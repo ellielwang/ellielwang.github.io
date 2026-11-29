@@ -1429,5 +1429,13 @@ export default [
  "images": [
   "src/photos/stories/11-28-2026-diya-balagopal-0.jpg"
  ]
+},
+{
+ "date": "11/29/2026",
+ "name": "lucas krawczak",
+ "body": "How do you go from seriously considering opera to helping businesses show up in AI search?\n\nAt 10 years old, Lucas Krawczak broke the family computer and took it apart, worried about what would happen when his parents found out.\n\nThen he managed to fix it, and he couldn't believe he'd been able to do that himself!\n\nHe kept using the family computer for the next two years, saved up for components, and built his own at twelve years old.\n\nCoding came a few years later, but music had been part of his life even longer!\n\nHe started violin when he was little, went to a choir and orchestra school, and spent years training his voice. He even acted too!\n\nBy tenth grade, he was seriously considering leaving his technical classes behind to pursue singing or opera.\n\nHe then chose the technical path because he was passionate about it and wanted to become someone with credibility in that world, someone who could lead.\n\nWhen we talked, I knew he was getting there!\n\nThese days, he's focused on helping businesses show up when people ask ChatGPT, Perplexity, or Gemini who to hire!\n\nMost companies have no idea what AI says about them, and he's building the tools to find out and fix it.\n\nHe also moved further into business and product, learning what it took to own a project.\n\nThere are parts of the earlier days he misses, like spending six hours absorbed in writing code.\n\nAnd music hasn't disappeared either; he still plays violin at cultural events in his Polish community.\n\nThe choice in tenth grade changed how he spent his time, but he still gets to play!\n\nVery grateful for Lucas Krawczak sharing his story with me, and for every person who has shown me the same thing: you just have to ask!",
+ "images": [
+  "src/photos/stories/11-29-2026-lucas-krawczak-0.jpg"
+ ]
 }
 ];
