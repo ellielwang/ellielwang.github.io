@@ -281,6 +281,7 @@ import i278 from "./photos/stories/11-26-2026-matthew-li-1.jpg";
 import i279 from "./photos/stories/11-27-2026-samyuktha-vijayakumar-nair-0.jpg";
 import i280 from "./photos/stories/11-28-2026-diya-balagopal-0.jpg";
 import i281 from "./photos/stories/11-29-2026-lucas-krawczak-0.jpg";
+import i282 from "./photos/stories/11-30-2026-bill-half-0.jpg";
 
 export default {
   "src/photos/stories/10-1-2026-nicholas-low-0.jpg": i0,
@@ -565,4 +566,5 @@ export default {
   "src/photos/stories/11-27-2026-samyuktha-vijayakumar-nair-0.jpg": i279,
   "src/photos/stories/11-28-2026-diya-balagopal-0.jpg": i280,
   "src/photos/stories/11-29-2026-lucas-krawczak-0.jpg": i281,
+  "src/photos/stories/11-30-2026-bill-half-0.jpg": i282,
 };

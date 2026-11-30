@@ -1437,5 +1437,13 @@ export default [
  "images": [
   "src/photos/stories/11-29-2026-lucas-krawczak-0.jpg"
  ]
+},
+{
+ "date": "11/30/2026",
+ "name": "bill half",
+ "body": "What can a pile of grapefruit rinds turn into?\n\nFor Bill Half, his first compost pile came with a surprise.\n\nAbout a year after adding his vegetable scraps, the rinds were gone, and he had beautiful soil! \n\nThat was in the mid-1970s, and Bill still remembers how amazed he was.\n\nNow, Bill gets to help children experience that same excitement about growing something themselves.\n\nHe's worked with three schools and about 100 children in grades 2, 3, and 4. \n\nThey plant potatoes in May and harvest them in September. \n\nSome go home with the kids, some are donated to a local food pantry, and some are shared through the school lunch program.\n\nOne child's comment has stayed with Bill: they wanted their mom to buy potatoes at the store so they could plant them. \n\nThe curiosity didn't stop when the farm visit ended!\n\nIn Walden, where Bill lives, fifth graders also start, plant, and harvest pumpkins. \n\nThey sell them at the school open house, and the proceeds help pay for an arts program for fifth through eighth graders. \n\nBill described the joy, enthusiasm, and laughter that come from children and adults getting their hands in the soil. It's one of the parts of farming he values most.\n\nHis own growing journey continued through community gardens. \n\nIn the early '90s, Bill borrowed a neighbor's field in New Hampshire to grow tomatoes. \n\nAfter moving to Vermont's Northeast Kingdom, he expanded his farm to six acres over a few years. Turning his compost pile went from a job for a shovel to a job for a tractor bucket!\n\nAnother opportunity came through a hospital in St. Johnsbury, where he was already selling produce. \n\nA nurse asked about starting a community-supported agriculture program, or CSA, for hospital employees. Later, Bill expanded to other workplaces, bringing boxes of fresh vegetables to people at their jobs.\n\nBill also values learning from the farmers around him. They ask questions, share what's working, and exchange ideas for caring for their crops. \n\nFrom those conversations to the children planting their first potatoes, he keeps finding ways to share what he grows and what he's learned.\n\nVery grateful for Bill Half sharing his story with me, and for every person who has shown me the same thing: you just have to ask!",
+ "images": [
+  "src/photos/stories/11-30-2026-bill-half-0.jpg"
+ ]
 }
 ];
