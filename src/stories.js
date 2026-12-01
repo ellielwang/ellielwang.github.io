@@ -1445,5 +1445,13 @@ export default [
  "images": [
   "src/photos/stories/11-30-2026-bill-half-0.jpg"
  ]
+},
+{
+ "date": "12/1/2026",
+ "name": "akaylah richardson",
+ "body": "How does one go from dreaming of acting professionally to leading a campus garden?\n\nFor Akaylah Richardson, it started with a required internship!\n\nAs a freshman in the Institute of Applied Agriculture at the University of Maryland, she needed a placement, and her advisor pointed her to the campus garden.\n\nAkaylah spent the summer turning soil, planting, watering, and weeding. Weeding was tedious, but she kept going back.\n\nToday, she's the president of the garden club!\n\nOne of Akaylah's favorite parts is the donation process.\n\nShe helps plan what gets planted, and the harvest goes to a pantry on campus.\n\nShe loves seeing people get excited about eating vegetables because they know where they came from, especially since a lot of students' diets aren't always the best when they first get to college!\n\nThe garden gave her something too.\n\nShe's lived near UMD her whole life, and volunteering there as a freshman helped her make friends and become more social.\n\nNow Akaylah helps make it a third space for other people: bouquet making, T-shirts bleached with leaves, little pollinators made from pipe cleaners.\n\nTheir last bouquet event had more people show up than signed up!\n\nShe didn't grow up gardening, though.\n\nHer grandparents in the South were big on produce, but she didn't start planting until high school, when she got deep into FFA and ended up president of her chapter.\n\nBefore that she wanted to act professionally, then be an artist (she still loves to draw!), then a lab scientist.\n\nThen, she took an intro environmental policy class spring of freshman year and it felt right!\n\nNow she's an environmental policy major working toward a paralegal certificate, thinking about environmental law.\n\nThe garden does have its challenges.\n\nMaryland weather can swing twenty degrees in a day, and there's one terrace where nothing seems to grow (last summer's soybeans didn't last).\n\nThe mint has spread so much that they mostly just snip the extra and send it to the pantry!\n\nAkaylah wants to come back someday and teach the way her advisor, Meredith, does.\n\nFor her, a lot of it comes down to personal impact: working alongside people and helping classmates who need fresh produce.\n\nVery grateful for Akaylah Richardson sharing her story with me, and for every person who has shown me the same thing: you just have to ask!",
+ "images": [
+  "src/photos/stories/12-01-2026-akaylah-richardson-0.jpg"
+ ]
 }
 ];
