@@ -1453,5 +1453,13 @@ export default [
  "images": [
   "src/photos/stories/12-01-2026-akaylah-richardson-0.jpg"
  ]
+},
+{
+ "date": "12/2/2026",
+ "name": "thomas d.",
+ "body": "How does someone end up teaching science to kids in a language he's still learning?\n\nA teacher mentioned the opportunity to Thomas D. a couple of years ago!\n\nHe'd gone to school speaking French, and at the time, he wasn't confident in his English yet.\n\nBut Thomas figured that if he could get a room of kids to understand him, he could get adults to understand him too!\n\nHe got to know the kids, they liked his teaching style, and he got to practice the parts of English that don't come from writing essays: pronouncing words, putting them together, and having small conversations with the kids he was teaching.\n\nThomas liked being able to teach science, laugh with the kids, and take a break from work for a while.\n\nEnglish shaped his content, too.\n\nThomas wasn't sure about making videos in a language he was still getting comfortable with, so he leaned into writing.\n\nHe told me his first post had done really well, but the ones after didn't always. \n\nThomas kept writing and paying attention to what worked!\n\nThe people he was meeting gave him a reason to keep going.\n\nSome of those creators are still friends he texts and shares what he's learning with! \n\nIf it's been a while, he'll send them a funny post to reconnect.\n\nThomas likes getting to know people naturally, without every conversation having to lead to something!\n\nI've felt that in a lot of these coffee chats, too; I've really valued the human connection I see from learning more about the people on this platform!\n\nThomas also told me about keeping a content dump in his notes.\n\nWhenever an idea comes to him while he's running or cooking, he writes it down. Then he sits down and turns those thoughts into a post!\n\nVery grateful for Thomas D. sharing his story with me, and for every person who has shown me the same thing: you just have to ask!",
+ "images": [
+  "src/photos/stories/12-02-2026-thomas-d-0.jpg"
+ ]
 }
 ];
