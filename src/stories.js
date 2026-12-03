@@ -1461,5 +1461,13 @@ export default [
  "images": [
   "src/photos/stories/12-02-2026-thomas-d-0.jpg"
  ]
+},
+{
+ "date": "12/3/2026",
+ "name": "tanvi gadamsetti",
+ "body": "Tanvi Gadamsetti grew up watching Shark Tank. Then she was the one standing on that stage!\n\nWhen her classmate Madhav shared his idea for better athletic gear, Tanvi understood why it mattered. As an athlete herself, she knew the problem he wanted to solve.\n\nShe joined to help, without even knowing what a startup was.\n\nBut the more they worked on the technology, the more Tanvi wanted to keep building it!\n\nAt Michigan State, their engineering backgrounds helped them explore the materials behind athletic gear.\n\nThey wanted to find ways to give everyday materials advanced benefits, making better gear accessible to more athletes.\n\nTheir first way to show people what they were working on was something simple: shoelaces!\n\nTanvi described laces that look and feel familiar but use tiny gripping ridges to help them stay tied during activity.\n\nThey brought a cart of laces to SneakerCon during NFL Draft weekend in Detroit.\n\nSeeing people buy and use something they'd built was a special moment, and they put the sales back into developing and testing the product!\n\nTanvi shared that joining Techstars in 2024 helped them see what they could build beyond laces.\n\nThe same materials work was opening possibilities in other industries, too.\n\nAppearing on Shark Tank as a student felt like a full-circle moment.\n\nTanvi shared that, as a woman of color in engineering, she also loved that other girls could see someone like her building in this field.\n\nAnd her idea of an athlete reaches beyond a team or a competition.\n\nTo Tanvi, it can be anyone moving with purpose, including an ER worker running to help someone.\n\nVery grateful for Tanvi Gadamsetti sharing her story with me, and for every person who has shown me the same thing: you just have to ask!",
+ "images": [
+  "src/photos/stories/12-03-2026-tanvi-gadamsetti-0.jpg"
+ ]
 }
 ];
