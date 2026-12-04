@@ -1469,5 +1469,13 @@ export default [
  "images": [
   "src/photos/stories/12-03-2026-tanvi-gadamsetti-0.jpg"
  ]
+},
+{
+ "date": "12/4/2026",
+ "name": "jayden cheung",
+ "body": "A bagel shop detour can turn into 100 days of running!\n\nI recently spoke with Jayden Cheung in San Francisco, and we just happened to be at the same place at the same time!\n\nOn a layover in New York, Jayden almost stayed in the airport, but instead, a friend sent him to a bagel shop, where the cashier pointed him toward Washington Square Park.\n\nHe walked right into a run Strava was hosting around the fountain, and they interviewed him on the spot and asked if he'd run a marathon.\n\nJayden said yes!\n\nHe had never run a marathon at the time, maybe a 10k at most.\n\nSo he started a challenge to run every single day, 100 days in a row, all the way to the marathon, and Strava ended up sponsoring him for the 2025 NYC Marathon!\n\nThat willingness to just go for it shows up everywhere in Jayden's story.\n\nJayden also shared how reaching out first has opened doors for him!\n\nWhen Strava helped him fall in love with running, he emailed one of the co-founders just to share how much it had changed his life, and got a reply the same day.\n\nAn engineer at Freebuff reached out to Jayden, and he ended up joining the team in San Francisco, doing go-to-market!\n\nJayden didn't always picture this path.\n\nAn AP Bio and AP Psych teacher first inspired him toward medicine, then one 100-level data science class changed everything, and he later switched to study neuroscience and data science at The University of British Columbia!\n\nHis college life started with the same kind of leap.\n\nJayden was placed in a dorm where he knew nobody, so he walked out of orientation and talked to the very first person he saw.\n\nBy the end of the year, that one conversation had grown into a friend group of thirty people in his dorm!\n\nJayden told me it taught him he could do more than he thought, especially in how he works with people.\n\nVery grateful for Jayden Cheung sharing his story with me, and for every person who has shown me the same thing: you just have to ask!",
+ "images": [
+  "src/photos/stories/12-04-2026-jayden-cheung-0.jpg"
+ ]
 }
 ];
