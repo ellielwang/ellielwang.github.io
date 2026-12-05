@@ -1477,5 +1477,13 @@ export default [
  "images": [
   "src/photos/stories/12-04-2026-jayden-cheung-0.jpg"
  ]
+},
+{
+ "date": "12/5/2026",
+ "name": "steve kuo",
+ "body": "How do you win 21 hackathons without writing any code?\n\nI asked Steve Kuo, who has won 21 of the roughly 50 hackathons he's been to!\n\nAt the Whopathon at SJSU, the challenge was to build a business on Whop and get as many people as possible to buy it. \n\nSteve had Whop build the business for him and spent the whole time selling it, posting about it everywhere he could.\n\nHe's been programming since he was 12 or 13, and around then he started talking to strangers online. That's where he learned how people act! \n\nHe later moved from San Diego to the Bay Area to go to hackathons in SF, and now he builds products at Whop. Right now he's on their referral program, one of the company's biggest priorities this quarter!\n\nHe works from 10am to 2am (!), and he likes being around other founders who work that hard too.\n\nSteve keeps two idea lists: hackathon ideas meant to win, startup ideas meant to help people.\n\nAfter 50 hackathons, he told me shipping 50 times teaches you about as much as shipping 10. So he tried something new: he interned for a red teaming researcher he met at a hackathon and built sandboxes to test and break AI agents.\n\nFor his next idea, he wants 100 people to send a 10-second voice memo and pay $5 for a score before he builds anything. His goal is $1,000 a month in revenue before an MVP! Steve shared that people eventually just want something that works.\n\nVery grateful to Steve Kuo for sharing his story with me, and for every person who has shown me the same thing: you just have to ask!",
+ "images": [
+  "src/photos/stories/12-05-2026-steve-kuo-0.jpg"
+ ]
 }
 ];
