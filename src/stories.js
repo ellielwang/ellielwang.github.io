@@ -1485,5 +1485,13 @@ export default [
  "images": [
   "src/photos/stories/12-05-2026-steve-kuo-0.jpg"
  ]
+},
+{
+ "date": "12/6/2026",
+ "name": "elie krugolets",
+ "body": "How does someone land an internship by making a video about the founder?\n\nElie Krugolets goes to Baruch in New York and is one of the new go-to-market interns at Todd, a frontier research lab building foundation technology and crop genetics for sustainable agriculture.\n\nHe came across Todd on LinkedIn and noticed applications would close after just 11 people. He got curious about the founder, Vincent Todd, so he made a video about him and posted it. Vincent saw it, messaged him, and invited him to intern!\n\nElie's studying finance with a CS minor! In high school, he was COO of a 15-person virtual company and won New York City's Business Plan Competition. Since then he's launched two projects of his own, Forge and Signlr.\n\nWhen we talked, he was honest about being torn between three paths: VC, content and marketing, or starting his own company. Right now, Elie's leaning toward startups! He's minoring in CS to understand founders building software and what he's building. He's also doubling down on content, posting regularly to share his journey along the way.\n\nElie also shared that he plays guitar every day, even when he gets home late after a long commute from school.\n\nExcited to keep interviewing the incredible people running farms across America alongside him!\n\nVery grateful for Elie Krugolets sharing his story with me, and for every person who has shown me the same thing: you just have to ask!",
+ "images": [
+  "src/photos/stories/12-06-2026-elie-krugolets-0.jpg"
+ ]
 }
 ];
