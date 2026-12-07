@@ -1493,5 +1493,13 @@ export default [
  "images": [
   "src/photos/stories/12-06-2026-elie-krugolets-0.jpg"
  ]
+},
+{
+ "date": "12/7/2026",
+ "name": "timothy ou",
+ "body": "Have you ever been nervous to hit post on LinkedIn?\n\nI personally was literally shaking the first time I did, and Timothy Ou was nervous too.\n\nHis first post was a reflection after freshman year, and he kept thinking someone would leave a mean comment, but nobody did!\n\nTimothy is a CS student at Cal State Fullerton, and he's directing Fully Hacks, their biggest hackathon, this spring.\n\nHe shared that he didn't know what Figma was freshman year, sent a half finished portfolio with his Figma Campus Leader application and got in anyway.\n\nTwo of the posts that blew up for him were actually not about his wins:\n\n1) He made it to Google's final round, got rejected, and posted about it, and so many people resonated with it that it led to 70K impressions.\n\n2) A few weeks later he shared what he learned from applying to 2,000 internships, and that reached 300K impressions.\n\nLinkedIn kind of became his journal, and now he mostly posts to help freshmen and sophomores who may feel late, like he once did.\n\nAs a sophomore, talking to Timothy reminded me why I started posting here in the first place!\n\nVery grateful for Timothy Ou sharing his story with me, and for every person who has shown me the same thing: you just have to ask!",
+ "images": [
+  "src/photos/stories/12-07-2026-timothy-ou-0.jpg"
+ ]
 }
 ];

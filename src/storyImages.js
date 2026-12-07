@@ -288,6 +288,7 @@ import i285 from "./photos/stories/12-03-2026-tanvi-gadamsetti-0.jpg";
 import i286 from "./photos/stories/12-04-2026-jayden-cheung-0.jpg";
 import i287 from "./photos/stories/12-05-2026-steve-kuo-0.jpg";
 import i288 from "./photos/stories/12-06-2026-elie-krugolets-0.jpg";
+import i289 from "./photos/stories/12-07-2026-timothy-ou-0.jpg";
 
 export default {
   "src/photos/stories/10-1-2026-nicholas-low-0.jpg": i0,
@@ -579,4 +580,5 @@ export default {
   "src/photos/stories/12-04-2026-jayden-cheung-0.jpg": i286,
   "src/photos/stories/12-05-2026-steve-kuo-0.jpg": i287,
   "src/photos/stories/12-06-2026-elie-krugolets-0.jpg": i288,
+  "src/photos/stories/12-07-2026-timothy-ou-0.jpg": i289,
 };
