@@ -1501,5 +1501,13 @@ export default [
  "images": [
   "src/photos/stories/12-07-2026-timothy-ou-0.jpg"
  ]
+},
+{
+ "date": "12/8/2026",
+ "name": "aslan wang",
+ "body": "Have you ever had to choose between two things you love?\n\nAslan Wang auditioned for music schools, got in, and was ready to become a professional cellist.\n\nThen his mom sat him down and told him music could be risky as a career prospect, so he went to UIUC for CS + Music instead!\n\nFor his first two years, Aslan practiced cello 2 to 3 hours a day on top of CS, and he shared it was getting really difficult to juggle both.\n\nHe had never done a hackathon until spring of sophomore year, when one showed up in his inbox advertising a $1 million prize pool (it wasn't real).\n\nHe went anyway, met his future cofounder there, and then won four hackathons in a row, including Hack Illinois and YHack at Yale.\n\nThat Hack Illinois win was his first LinkedIn post, and the project turned into a startup.\n\nAfter hearing a VC partner give a talk, Aslan emailed him, and that email landed them an interview with an accelerator!\n\nWhat stuck with me most was why he still posts: he wanted to play music to inspire people, and now he does the same thing by sharing his stories in tech.\n\nAs someone who also grew up around classical training, I really related to wanting to share stories through music and tech!\n\nVery grateful for Aslan Wang sharing his story with me, and for every person who has shown me the same thing: you just have to ask!",
+ "images": [
+  "src/photos/stories/12-08-2026-aslan-wang-0.jpg"
+ ]
 }
 ];
