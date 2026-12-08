@@ -250,7 +250,8 @@ export default [
    "src/photos/stories/7-26-2026-karishma-pandit-0.jpg",
    "src/photos/stories/7-26-2026-karishma-pandit-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7487540307488698368/"},
  {
   "date": "7/27/2026",
   "name": "jeff nguyen",
@@ -261,7 +262,8 @@ export default [
    "src/photos/stories/7-27-2026-jeff-nguyen-0.jpg",
    "src/photos/stories/7-27-2026-jeff-nguyen-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7487902691000573952/"},
  {
   "date": "7/28/2026",
   "name": "dr. christina serrano",
@@ -271,7 +273,8 @@ export default [
    "src/photos/stories/7-28-2026-dr-christina-serrano-0.jpg",
    "src/photos/stories/7-28-2026-dr-christina-serrano-1.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7488265083576508416/"},
  {
   "date": "7/29/2026",
   "name": "jacob frausto",
@@ -281,7 +284,8 @@ export default [
    "src/photos/stories/7-29-2026-jacob-frausto-0.jpg",
    "src/photos/stories/7-29-2026-jacob-frausto-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7488627471454732288/"},
  {
   "date": "7/30/2026",
   "name": "connie ma",
@@ -291,7 +295,8 @@ export default [
    "src/photos/stories/7-30-2026-connie-ma-1.png",
    "src/photos/stories/7-30-2026-connie-ma-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7488989858896613376/"},
  {
   "date": "7/31/2026",
   "name": "dr. irakli shalikashvili",
@@ -301,7 +306,8 @@ export default [
    "src/photos/stories/7-31-2026-dr-irakli-shalikashvili-0.png",
    "src/photos/stories/7-31-2026-dr-irakli-shalikashvili-1.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7489352246707597312/"},
  {
   "date": "8/1/2026",
   "name": "nithya vembu",
@@ -313,7 +319,8 @@ export default [
    "src/photos/stories/8-1-2026-nithya-vembu-1.jpg",
    "src/photos/stories/8-1-2026-nithya-vembu-2.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7489714634573303808/"},
  {
   "date": "8/2/2026",
   "name": "jay yang",
@@ -323,7 +330,8 @@ export default [
    "src/photos/stories/8-2-2026-jay-yang-0.png",
    "src/photos/stories/8-2-2026-jay-yang-1.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7490077022514352130/"},
  {
   "date": "8/3/2026",
   "name": "gergana droumeva",
@@ -333,7 +341,8 @@ export default [
    "src/photos/stories/8-3-2026-gergana-droumeva-1.jpg",
    "src/photos/stories/8-3-2026-gergana-droumeva-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7490439406143643648/"},
  {
   "date": "8/4/2026",
   "name": "ava martinez",
@@ -343,7 +352,8 @@ export default [
    "src/photos/stories/8-4-2026-ava-martinez-1.png",
    "src/photos/stories/8-4-2026-ava-martinez-0.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7490801798639812608/"},
  {
   "date": "8/5/2026",
   "name": "dennis chen",
@@ -353,7 +363,8 @@ export default [
    "src/photos/stories/8-5-2026-dennis-chen-0.jpg",
    "src/photos/stories/8-5-2026-dennis-chen-1.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7491164186064973825/"},
  {
   "date": "8/6/2026",
   "name": "eshani ram",
@@ -363,7 +374,8 @@ export default [
    "src/photos/stories/8-6-2026-eshani-ram-1.png",
    "src/photos/stories/8-6-2026-eshani-ram-0.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7491526574006022144/"},
  {
   "date": "8/7/2026",
   "name": "gabriela aguilar castillo",
@@ -373,7 +385,8 @@ export default [
    "src/photos/stories/8-7-2026-gabriela-aguilar-castillo-0.png",
    "src/photos/stories/8-7-2026-gabriela-aguilar-castillo-1.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7491888961800409088/"},
  {
   "date": "8/8/2026",
   "name": "joaquin santander",
@@ -383,7 +396,8 @@ export default [
    "src/photos/stories/8-8-2026-joaquin-santander-0.png",
    "src/photos/stories/8-8-2026-joaquin-santander-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7492251349687042048/"},
  {
   "date": "8/9/2026",
   "name": "amanda schultz",
@@ -393,7 +407,8 @@ export default [
    "src/photos/stories/8-9-2026-amanda-schultz-0.png",
    "src/photos/stories/8-9-2026-amanda-schultz-1.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7492613737586180096/"},
  {
   "date": "8/10/2026",
   "name": "anandhi bharadwaj",
@@ -404,7 +419,8 @@ export default [
    "src/photos/stories/8-10-2026-anandhi-bharadwaj-0.jpg",
    "src/photos/stories/8-10-2026-anandhi-bharadwaj-2.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7492976125397102592/"},
  {
   "date": "8/11/2026",
   "name": "naman mehrotra",
@@ -414,7 +430,8 @@ export default [
    "src/photos/stories/8-11-2026-naman-mehrotra-0.jpg",
    "src/photos/stories/8-11-2026-naman-mehrotra-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7493338513728323584/"},
  {
   "date": "8/12/2026",
   "name": "matthew huang",
@@ -424,7 +441,8 @@ export default [
    "src/photos/stories/8-12-2026-matthew-huang-0.jpg",
    "src/photos/stories/8-12-2026-matthew-huang-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7493700901065428992/"},
  {
   "date": "8/13/2026",
   "name": "matthew foster",
@@ -435,7 +453,8 @@ export default [
    "src/photos/stories/8-13-2026-matthew-foster-1.jpg",
    "src/photos/stories/8-13-2026-matthew-foster-2.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7494063633585377280/"},
  {
   "date": "8/14/2026",
   "name": "akosua opoku",
@@ -445,7 +464,8 @@ export default [
    "src/photos/stories/8-14-2026-akosua-opoku-1.png",
    "src/photos/stories/8-14-2026-akosua-opoku-0.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7494425677333438464/"},
  {
   "date": "8/15/2026",
   "name": "sai shankar sadhu",
@@ -456,7 +476,8 @@ export default [
    "src/photos/stories/8-15-2026-sai-shankar-sadhu-1.jpg",
    "src/photos/stories/8-15-2026-sai-shankar-sadhu-2.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7494788064779677696/"},
  {
   "date": "8/16/2026",
   "name": "Keira Smyth Gravina",
@@ -466,7 +487,8 @@ export default [
    "src/photos/stories/8-16-2026-keira-smyth-gravina-1.png",
    "src/photos/stories/8-16-2026-keira-smyth-gravina-0.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7495150448333680640/"},
  {
   "date": "8/17/2026",
   "name": "syruis zhang",
@@ -476,7 +498,8 @@ export default [
    "src/photos/stories/8-17-2026-syruis-zhang-1.png",
    "src/photos/stories/8-17-2026-syruis-zhang-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7495512840682795008/"},
  {
   "date": "8/18/2026",
   "name": "miffy wang",
@@ -486,7 +509,8 @@ export default [
    "src/photos/stories/8-18-2026-miffy-wang-0.png",
    "src/photos/stories/8-18-2026-miffy-wang-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7495875228351320064/"},
  {
   "date": "8/19/2026",
   "name": "zawadi pilipili",
@@ -496,7 +520,8 @@ export default [
    "src/photos/stories/8-19-2026-zawadi-pilipili-0.png",
    "src/photos/stories/8-19-2026-zawadi-pilipili-1.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7496237616195956739/"},
  {
   "date": "8/20/2026",
   "name": "patrick pickren",
@@ -508,7 +533,8 @@ export default [
    "src/photos/stories/8-20-2026-patrick-pickren-3.png",
    "src/photos/stories/8-20-2026-patrick-pickren-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7496600004090859521/"},
  {
   "date": "8/21/2026",
   "name": "solo",
@@ -518,7 +544,8 @@ export default [
    "src/photos/stories/8-21-2026-solo-1.jpg",
    "src/photos/stories/8-21-2026-solo-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7496962391935590400/"},
  {
   "date": "8/22/2026",
   "name": "subal kumar",
@@ -528,7 +555,8 @@ export default [
    "src/photos/stories/8-22-2026-subal-kumar-1.jpg",
    "src/photos/stories/8-22-2026-subal-kumar-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7497324779964665856/"},
  {
   "date": "8/23/2026",
   "name": "anshi purohit",
@@ -541,7 +569,8 @@ export default [
    "src/photos/stories/8-23-2026-anshi-purohit-2.png",
    "src/photos/stories/8-23-2026-anshi-purohit-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7497687167679324160/"},
  {
   "date": "8/25/2026",
   "name": "macy felton",
@@ -550,7 +579,8 @@ export default [
   "images": [
    "src/photos/stories/8-24-2026-macy-felton-0.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7498049555557445633/"},
  {
   "date": "8/26/2026",
   "name": "francine tran",
@@ -560,7 +590,8 @@ export default [
    "src/photos/stories/8-25-2026-francine-tran-1.jpg",
    "src/photos/stories/8-25-2026-francine-tran-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7498411943427297280/"},
  {
   "date": "8/27/2026",
   "name": "rohan mistry",
@@ -570,7 +601,8 @@ export default [
    "src/photos/stories/8-26-2026-rohan-mistry-0.jpg",
    "src/photos/stories/8-26-2026-rohan-mistry-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7498774331351588865/"},
  {
   "date": "8/28/2026",
   "name": "alyssa lee",
@@ -580,7 +612,8 @@ export default [
    "src/photos/stories/8-27-2026-alyssa-lee-0.jpg",
    "src/photos/stories/8-27-2026-alyssa-lee-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7499136719183761408/"},
  {
   "date": "8/29/2026",
   "name": "lalo de armas",
@@ -590,7 +623,8 @@ export default [
    "src/photos/stories/8-28-2026-lalo-de-armas-0.jpg",
    "src/photos/stories/8-28-2026-lalo-de-armas-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7499499107011461120/"},
  {
   "date": "8/30/2026",
   "name": "kolton rice",
@@ -600,7 +634,8 @@ export default [
    "src/photos/stories/8-29-2026-kolton-rice-1.jpg",
    "src/photos/stories/8-29-2026-kolton-rice-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7499861494998757376/"},
  {
   "date": "8/31/2026",
   "name": "vivian lin",
@@ -610,7 +645,8 @@ export default [
    "src/photos/stories/8-30-2026-vivian-lin-1.jpg",
    "src/photos/stories/8-30-2026-vivian-lin-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7500224661952253952/"},
  {
   "date": "9/1/2026",
   "name": "subal kumar",
@@ -620,7 +656,8 @@ export default [
    "src/photos/stories/8-31-2026-subal-kumar-1.jpg",
    "src/photos/stories/8-31-2026-subal-kumar-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7500586270625181696/"},
  {
   "date": "9/2/2026",
   "name": "jaron tan",
@@ -629,7 +666,8 @@ export default [
   "images": [
    "src/photos/stories/9-1-2026-jaron-tan-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7500948658650021889/"},
  {
   "date": "9/3/2026",
   "name": "yash alluri",
@@ -638,7 +676,8 @@ export default [
   "images": [
    "src/photos/stories/9-2-2026-yash-alluri-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7501324615676317696/"},
  {
   "date": "9/4/2026",
   "name": "alice lan",
@@ -649,7 +688,8 @@ export default [
    "src/photos/stories/9-3-2026-alice-lan-0.jpg",
    "src/photos/stories/9-3-2026-alice-lan-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7501673434310135808/"},
  {
   "date": "9/5/2026",
   "name": "anthony wang",
@@ -659,7 +699,8 @@ export default [
    "src/photos/stories/9-4-2026-anthony-wang-1.jpg",
    "src/photos/stories/9-4-2026-anthony-wang-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7502035822146125824/"},
  {
   "date": "9/6/2026",
   "name": "dior muankaew",
@@ -669,7 +710,8 @@ export default [
    "src/photos/stories/9-5-2026-dior-muankaew-1.jpg",
    "src/photos/stories/9-5-2026-dior-muankaew-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7502398210057998337/"},
  {
   "date": "9/7/2026",
   "name": "evan kong",
@@ -679,7 +721,8 @@ export default [
    "src/photos/stories/9-6-2026-evan-kong-1.jpg",
    "src/photos/stories/9-6-2026-evan-kong-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7502760597843800064/"},
  {
   "date": "9/8/2026",
   "name": "rui maki",
@@ -689,7 +732,8 @@ export default [
    "src/photos/stories/9-7-2026-rui-maki-1.jpg",
    "src/photos/stories/9-7-2026-rui-maki-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7503122985663307776/"},
  {
   "date": "9/9/2026",
   "name": "zexi li",
@@ -701,7 +745,8 @@ export default [
    "src/photos/stories/9-8-2026-zexi-li-2.png",
    "src/photos/stories/9-8-2026-zexi-li-3.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7503485373566861315/"},
  {
   "date": "9/10/2026",
   "name": "ashutos jain",
@@ -711,7 +756,8 @@ export default [
    "src/photos/stories/9-9-2026-ashutos-jain-0.jpg",
    "src/photos/stories/9-9-2026-ashutos-jain-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7503847761528926208/"},
  {
   "date": "9/11/2026",
   "name": "rachel paiz",
@@ -721,7 +767,8 @@ export default [
    "src/photos/stories/9-10-2026-rachel-paiz-1.jpg",
    "src/photos/stories/9-10-2026-rachel-paiz-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7504210149365039105/"},
  {
   "date": "9/12/2026",
   "name": "elisha kim",
@@ -730,7 +777,8 @@ export default [
   "images": [
    "src/photos/stories/9-11-2026-elisha-kim-0.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7504572537209712640/"},
  {
   "date": "9/13/2026",
   "name": "marko ciganovic",
@@ -739,7 +787,8 @@ export default [
   "images": [
    "src/photos/stories/9-12-2026-marko-ciganovic-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7504934925012250624/"},
  {
   "date": "9/14/2026",
   "name": "jessica jones",
@@ -749,7 +798,8 @@ export default [
    "src/photos/stories/9-13-2026-jessica-jones-0.jpg",
    "src/photos/stories/9-13-2026-jessica-jones-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7505297312882102272/"},
  {
   "date": "9/15/2026",
   "name": "akshat kumar",
@@ -758,7 +808,8 @@ export default [
   "images": [
    "src/photos/stories/9-14-2026-akshat-kumar-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7505659702215864320/"},
  {
   "date": "9/16/2026",
   "name": "ayanna varma",
@@ -767,7 +818,8 @@ export default [
   "images": [
    "src/photos/stories/9-15-2026-ayanna-varma-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7506022090995572737/"},
  {
   "date": "9/17/2026",
   "name": "shivansh rastogi",
@@ -776,7 +828,8 @@ export default [
   "images": [
    "src/photos/stories/9-16-2026-shivansh-rastogi-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7506384477766594562/"},
  {
   "date": "9/18/2026",
   "name": "jillian loux",
@@ -787,7 +840,8 @@ export default [
    "src/photos/stories/9-17-2026-jillian-loux-2.jpg",
    "src/photos/stories/9-17-2026-jillian-loux-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7506746865011388416/"},
  {
   "date": "9/19/2026",
   "name": "phil-ho combatir",
@@ -796,7 +850,8 @@ export default [
   "images": [
    "src/photos/stories/9-18-2026-phil-ho-combatir-0.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7507109252260438016/"},
  {
   "date": "9/20/2026",
   "name": "kennard liong",
@@ -805,7 +860,8 @@ export default [
   "images": [
    "src/photos/stories/9-19-2026-kennard-liong-0.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7507471640067235841/"},
  {
   "date": "9/21/2026",
   "name": "joe radest",
@@ -815,7 +871,8 @@ export default [
    "src/photos/stories/9-20-2026-joe-radest-1.png",
    "src/photos/stories/9-20-2026-joe-radest-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7507834029736554496/"},
  {
   "date": "9/22/2026",
   "name": "joe nedza",
@@ -825,7 +882,8 @@ export default [
    "src/photos/stories/9-21-2026-joe-nedza-1.png",
    "src/photos/stories/9-21-2026-joe-nedza-0.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7508196415869939712/"},
  {
   "date": "9/23/2026",
   "name": "chloe hughes",
@@ -835,7 +893,8 @@ export default [
    "src/photos/stories/9-22-2026-chloe-hughes-0.jpg",
    "src/photos/stories/9-22-2026-chloe-hughes-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7508558803685113856/"},
  {
   "date": "9/24/2026",
   "name": "jibran khalil",
@@ -844,7 +903,8 @@ export default [
   "images": [
    "src/photos/stories/9-23-2026-jibran-khalil-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7508936039399325697/"},
  {
   "date": "9/25/2026",
   "name": "eric d'amico",
@@ -855,7 +915,8 @@ export default [
    "src/photos/stories/9-24-2026-eric-d-amico-1.jpg",
    "src/photos/stories/9-24-2026-eric-d-amico-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7509283580594925569/"},
  {
   "date": "9/26/2026",
   "name": "ezekiel wood & lemma post",
@@ -870,7 +931,8 @@ export default [
    "src/photos/stories/9-25-2026-ezekiel-wood-lemma-post-5.png",
    "src/photos/stories/9-25-2026-ezekiel-wood-lemma-post-6.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7509645967340519424/"},
  {
   "date": "9/27/2026",
   "name": "fredrick okwudili",
@@ -879,7 +941,8 @@ export default [
   "images": [
    "src/photos/stories/9-26-2026-fredrick-okwudili-0.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7510008355202195456/"},
  {
   "date": "9/28/2026",
   "name": "manoj d",
@@ -889,7 +952,8 @@ export default [
   "images": [
    "src/photos/stories/9-27-2026-manoj-d-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7510371519991111680/"},
  {
   "date": "9/29/2026",
   "name": "jonathan pertchik",
@@ -899,7 +963,8 @@ export default [
    "src/photos/stories/9-28-2026-jonathan-pertchik-1.jpg",
    "src/photos/stories/9-28-2026-jonathan-pertchik-0.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7510733130870284288/"},
  {
   "date": "9/30/2026",
   "name": "dominick filipponi",
@@ -908,7 +973,8 @@ export default [
   "images": [
    "src/photos/stories/9-29-2026-dominick-filipponi-0.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7511095518777810945/"},
  {
   "date": "10/1/2026",
   "name": "jerry zhu",
@@ -917,7 +983,8 @@ export default [
   "images": [
    "src/photos/stories/9-30-2026-jerry-zhu-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7511457906651951104/"},
  {
   "date": "10/2/2026",
   "name": "nicholas low",
@@ -926,7 +993,8 @@ export default [
   "images": [
    "src/photos/stories/10-1-2026-nicholas-low-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7511820294500532224/"},
  {
   "date": "10/3/2026",
   "name": "dimas aryo",
@@ -936,7 +1004,8 @@ export default [
    "src/photos/stories/10-2-2026-dimas-aryo-0.jpg",
    "src/photos/stories/10-2-2026-dimas-aryo-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7512182682416599042/"},
  {
   "date": "10/5/2026",
   "name": "abdulsaboor shaikh",
@@ -945,7 +1014,8 @@ export default [
   "images": [
    "src/photos/stories/10-3-2026-abdulsaboor-shaikh-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7512907458072268800/"},
  {
   "date": "10/6/2026",
   "name": "duy nguyen",
@@ -954,7 +1024,8 @@ export default [
   "images": [
    "src/photos/stories/10-4-2026-duy-nguyen-0.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7513269845988282368/"},
  {
   "date": "10/7/2026",
   "name": "arthur park",
@@ -964,7 +1035,8 @@ export default [
    "src/photos/stories/10-5-2026-arthur-park-0.jpg",
    "src/photos/stories/10-5-2026-arthur-park-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7513632233908228097/"},
  {
   "date": "10/8/2026",
   "name": "Jose Cruz-Lopez",
@@ -973,7 +1045,8 @@ export default [
   "images": [
    "src/photos/stories/10-8-2026-jose-cruz-lopez-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7513994621513809921/"},
  {
   "date": "10/9/2026",
   "name": "tracy huang",
@@ -982,7 +1055,8 @@ export default [
   "images": [
    "src/photos/stories/10-9-2026-tracy-huang-0.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7514357009371299840/"},
  {
   "date": "10/10/2026",
   "name": "radin shahravan",
@@ -991,7 +1065,8 @@ export default [
   "images": [
    "src/photos/stories/10-10-2026-radin-shahravan-0.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7514719397354209282/"},
  {
   "date": "10/11/2026",
   "name": "solo",
@@ -1002,7 +1077,8 @@ export default [
    "src/photos/stories/10-11-2026-solo-2.png",
    "src/photos/stories/10-11-2026-solo-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7515081785110810626/"},
  {
   "date": "10/12/2026",
   "name": "eesha banala",
@@ -1011,7 +1087,8 @@ export default [
   "images": [
    "src/photos/stories/10-12-2026-eesha-banala-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7515444173815083009/"},
  {
   "date": "10/13/2026",
   "name": "Sofiat Olanrewaju",
@@ -1020,7 +1097,8 @@ export default [
   "images": [
    "src/photos/stories/10-13-2026-sofiat-olanrewaju-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7515806560833622016/"},
  {
   "date": "10/14/2026",
   "name": "Tony Erwin, MSF CBDA",
@@ -1029,7 +1107,8 @@ export default [
   "images": [
    "src/photos/stories/10-14-2026-tony-erwin-msf-cbda-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7516168948753747968/"},
  {
   "date": "10/15/2026",
   "name": "ashlynn wong",
@@ -1039,7 +1118,8 @@ export default [
    "src/photos/stories/10-15-2026-ashlynn-wong-1.jpg",
    "src/photos/stories/10-15-2026-ashlynn-wong-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7516531336577216512/"},
  {
   "date": "10/16/2026",
   "name": "tami maeda",
@@ -1050,7 +1130,8 @@ export default [
    "src/photos/stories/10-7-2026-got-reuploaded-tami-maeda-0.jpg",
    "src/photos/stories/10-7-2026-got-reuploaded-tami-maeda-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7516878373315477504/"},
  {
   "date": "10/16/2026",
   "name": "jasmina holikov",
@@ -1059,7 +1140,8 @@ export default [
   "images": [
    "src/photos/stories/10-16-2026-jasmina-holikov-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7516893724430462976/"},
  {
   "date": "10/17/2026",
   "name": "jeff aquino",
@@ -1068,7 +1150,8 @@ export default [
   "images": [
    "src/photos/stories/10-17-2026-jeff-aquino-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7517256112341929984/"},
  {
   "date": "10/18/2026",
   "name": "yusuf mohamoud",
@@ -1077,7 +1160,8 @@ export default [
    "src/photos/stories/10-18-2026-yusuf-mohamoud-0.jpg",
    "src/photos/stories/10-18-2026-yusuf-mohamoud-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7517618500161638400/"},
  {
   "date": "10/19/2026",
   "name": "roshan ramani",
@@ -1085,7 +1169,8 @@ export default [
   "images": [
    "src/photos/stories/10-19-2026-roshan-ramani-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7517980892439498752/"},
  {
   "date": "10/20/2026",
   "name": "teagan yuen",
@@ -1093,7 +1178,8 @@ export default [
   "images": [
    "src/photos/stories/10-20-2026-teagan-yuen-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7518343271698575360/"},
 {
  "date": "10/21/2026",
  "name": "lukas gross",
@@ -1101,7 +1187,8 @@ export default [
  "images": [
   "src/photos/stories/10-21-2026-lukas-gross-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7518705663825522688/"},
 {
  "date": "10/22/2026",
  "name": "nathan stanford",
@@ -1109,7 +1196,8 @@ export default [
  "images": [
   "src/photos/stories/10-22-2026-nathan-stanford-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7519068051636510720/"},
 {
  "date": "10/23/2026",
  "name": "enrique yervez",
@@ -1117,7 +1205,8 @@ export default [
  "images": [
   "src/photos/stories/10-23-2026-enrique-yervez-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7519430439506391040/"},
 {
  "date": "10/24/2026",
  "name": "umar faheem",
@@ -1125,7 +1214,8 @@ export default [
  "images": [
   "src/photos/stories/10-24-2026-umar-faheem-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7519792827346767872/"},
 {
  "date": "10/25/2026",
  "name": "kyan navaja",
@@ -1133,7 +1223,8 @@ export default [
  "images": [
   "src/photos/stories/10-25-2026-kyan-navaja-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7520155215229116417/"},
 {
  "date": "10/26/2026",
  "name": "david derama",
@@ -1141,7 +1232,8 @@ export default [
  "images": [
   "src/photos/stories/10-26-2026-david-derama-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7520517603132440578/"},
 {
  "date": "10/27/2026",
  "name": "adeetya jain",
@@ -1149,7 +1241,8 @@ export default [
  "images": [
   "src/photos/stories/10-27-2026-adeetya-jain-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7520879990968684545/"},
 {
  "date": "10/28/2026",
  "name": "denise zivkovic",
@@ -1158,7 +1251,8 @@ export default [
   "src/photos/stories/10-28-2026-denise-zivkovic-0.jpg",
   "src/photos/stories/10-28-2026-denise-zivkovic-1.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7521242374635712513/"},
 {
  "date": "10/29/2026",
  "name": "haolin feng",
@@ -1167,7 +1261,8 @@ export default [
   "src/photos/stories/10-29-2026-haolin-feng-0.jpg",
   "src/photos/stories/10-29-2026-haolin-feng-1.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7521604766683086849/"},
 {
  "date": "10/30/2026",
  "name": "wilman chan",
@@ -1175,7 +1270,8 @@ export default [
  "images": [
   "src/photos/stories/10-30-2026-wilman-chan-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7521967154615750657/"},
 {
  "date": "10/31/2026",
  "name": "muneeb ahmad khan",
@@ -1183,7 +1279,8 @@ export default [
  "images": [
   "src/photos/stories/10-31-2026-muneeb-ahmad-khan-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7522329542414385152/"},
 {
  "date": "11/1/2026",
  "name": "rutger wiersma",
@@ -1191,7 +1288,8 @@ export default [
  "images": [
   "src/photos/stories/11-1-2026-rutger-wiersma-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7522707029837250560/"},
 {
  "date": "11/2/2026",
  "name": "andrew hsu",
@@ -1201,7 +1299,8 @@ export default [
   "src/photos/stories/11-2-2026-andrew-hsu-1.jpg",
   "src/photos/stories/11-2-2026-andrew-hsu-2.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7523069417673580545/"},
 {
  "date": "11/3/2026",
  "name": "tristan ly",
@@ -1218,7 +1317,8 @@ export default [
  "images": [
   "src/photos/stories/11-4-2026-arda-dinc-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7523794194490892288/"},
 {
  "date": "11/5/2026",
  "name": "cory poon",
@@ -1226,7 +1326,8 @@ export default [
  "images": [
   "src/photos/stories/11-5-2026-cory-poon-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7524156581261803522/"},
 {
  "date": "11/6/2026",
  "name": "atharva jaywant",
@@ -1234,7 +1335,8 @@ export default [
  "images": [
   "src/photos/stories/11-6-2026-atharva-jaywant-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7524518970331295744/"},
 {
  "date": "11/7/2026",
  "name": "leonard ang",
@@ -1242,7 +1344,8 @@ export default [
  "images": [
   "src/photos/stories/11-7-2026-leonard-ang-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7524881356959498240/"},
 {
  "date": "11/8/2026",
  "name": "emma chaffee",
@@ -1252,7 +1355,8 @@ export default [
   "src/photos/stories/11-8-2026-emma-chaffee-1.jpg",
   "src/photos/stories/11-8-2026-emma-chaffee-2.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7525243744841838592/"},
 {
  "date": "11/9/2026",
  "name": "ameya naduvalath",
@@ -1261,7 +1365,8 @@ export default [
   "src/photos/stories/11-9-2026-ameya-naduvalath-0.jpg",
   "src/photos/stories/11-9-2026-ameya-naduvalath-1.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7525606132740984832/"},
 {
  "date": "11/10/2026",
  "name": "paarth khopkar",
@@ -1269,7 +1374,8 @@ export default [
  "images": [
   "src/photos/stories/11-10-2026-paarth-khopkar-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7525968516370337794/"},
 {
  "date": "11/11/2026",
  "name": "oscar gaske",
@@ -1278,7 +1384,8 @@ export default [
   "src/photos/stories/11-11-2026-oscar-gaske-0.jpg",
   "src/photos/stories/11-11-2026-oscar-gaske-1.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7526330908434579456/"},
 {
  "date": "11/12/2026",
  "name": "vibhuti bhutalia",
@@ -1286,7 +1393,8 @@ export default [
  "images": [
   "src/photos/stories/11-12-2026-vibhuti-bhutalia-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7526693296438480896/"},
 {
  "date": "11/13/2026",
  "name": "trixie litan",
@@ -1295,7 +1403,8 @@ export default [
   "src/photos/stories/11-13-2026-trixie-litan-0.jpg",
   "src/photos/stories/11-13-2026-trixie-litan-1.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7527055684266496000/"},
 {
  "date": "11/14/2026",
  "name": "oliver cingl",
@@ -1304,7 +1413,8 @@ export default [
   "src/photos/stories/11-14-2026-oliver-cingl-0.jpg",
   "src/photos/stories/11-14-2026-oliver-cingl-1.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7527418072035426304/"},
 {
  "date": "11/15/2026",
  "name": "rian corcino",
@@ -1312,7 +1422,8 @@ export default [
  "images": [
   "src/photos/stories/11-15-2026-rian-corcino-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7527780459901026304/"},
 {
  "date": "11/16/2026",
  "name": "muskan waraich",
@@ -1323,7 +1434,8 @@ export default [
   "src/photos/stories/11-16-2026-muskan-waraich-2.jpg",
   "src/photos/stories/11-16-2026-muskan-waraich-3.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7528142847787696128/"},
 {
  "date": "11/17/2026",
  "name": "rhyon caleb foz-santos",
@@ -1331,7 +1443,8 @@ export default [
  "images": [
   "src/photos/stories/11-17-2026-rhyon-caleb-foz-santos-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7528505235653169152/"},
 {
  "date": "11/18/2026",
  "name": "irene sanders",
@@ -1339,7 +1452,8 @@ export default [
  "images": [
   "src/photos/stories/11-18-2026-irene-sanders-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7528867623741321216/"},
 {
  "date": "11/19/2026",
  "name": "noah kostesku",
@@ -1347,7 +1461,8 @@ export default [
  "images": [
   "src/photos/stories/11-19-2026-noah-kostesku-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7529230007836168192/"},
 {
  "date": "11/20/2026",
  "name": "karu thompson",
@@ -1356,7 +1471,8 @@ export default [
   "src/photos/stories/11-20-2026-karu-thompson-0.jpg",
   "src/photos/stories/11-20-2026-karu-thompson-1.jpg"
  ]
-}
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7529592399229177856/"}
 ,
 {
  "date": "11/21/2026",
@@ -1365,7 +1481,8 @@ export default [
  "images": [
   "src/photos/stories/11-21-2026-erick-turricelli-0.jpg"
  ]
-}
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7529954787103211520/"}
 ,
 {
  "date": "11/22/2026",
@@ -1375,7 +1492,8 @@ export default [
   "src/photos/stories/11-22-2026-janine-kong-0.jpg",
   "src/photos/stories/11-22-2026-janine-kong-1.jpg"
  ]
-}
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7530317175006593025/"}
 ,
 {
  "date": "11/23/2026",
@@ -1384,7 +1502,8 @@ export default [
  "images": [
   "src/photos/stories/11-23-2026-javier-zamora-0.jpg"
  ]
-}
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7530679565451456512/"}
 ,
 {
  "date": "11/24/2026",
@@ -1393,7 +1512,8 @@ export default [
  "images": [
   "src/photos/stories/11-24-2026-jessica-breaux-0.jpg"
  ]
-}
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7531041950683021312/"}
 ,
 {
  "date": "11/25/2026",
@@ -1402,7 +1522,8 @@ export default [
  "images": [
   "src/photos/stories/11-25-2026-beth-everett-0.jpg"
  ]
-}
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7531404338565419008/"}
 ,
 {
  "date": "11/26/2026",
@@ -1412,7 +1533,8 @@ export default [
   "src/photos/stories/11-26-2026-matthew-li-0.jpg",
   "src/photos/stories/11-26-2026-matthew-li-1.jpg"
  ]
-}
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7531766726447763457/"}
 ,
 {
  "date": "11/27/2026",
@@ -1421,7 +1543,8 @@ export default [
  "images": [
   "src/photos/stories/11-27-2026-samyuktha-vijayakumar-nair-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7532129114279940096/"},
 {
  "date": "11/28/2026",
  "name": "diya balagopal",
@@ -1429,7 +1552,8 @@ export default [
  "images": [
   "src/photos/stories/11-28-2026-diya-balagopal-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7532491497930252288/"},
 {
  "date": "11/29/2026",
  "name": "lucas krawczak",
@@ -1437,7 +1561,8 @@ export default [
  "images": [
   "src/photos/stories/11-29-2026-lucas-krawczak-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7532853890095190016/"},
 {
  "date": "11/30/2026",
  "name": "bill half",
@@ -1445,7 +1570,8 @@ export default [
  "images": [
   "src/photos/stories/11-30-2026-bill-half-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7533216273661341696/"},
 {
  "date": "12/1/2026",
  "name": "akaylah richardson",
@@ -1453,7 +1579,8 @@ export default [
  "images": [
   "src/photos/stories/12-01-2026-akaylah-richardson-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7533578665725722626/"},
 {
  "date": "12/2/2026",
  "name": "thomas d.",
@@ -1461,7 +1588,8 @@ export default [
  "images": [
   "src/photos/stories/12-02-2026-thomas-d-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7533941054094643200/"},
 {
  "date": "12/3/2026",
  "name": "tanvi gadamsetti",
@@ -1469,7 +1597,8 @@ export default [
  "images": [
   "src/photos/stories/12-03-2026-tanvi-gadamsetti-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7534303441473454080/"},
 {
  "date": "12/4/2026",
  "name": "jayden cheung",
@@ -1477,7 +1606,8 @@ export default [
  "images": [
   "src/photos/stories/12-04-2026-jayden-cheung-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7534665829318082560/"},
 {
  "date": "12/5/2026",
  "name": "steve kuo",
@@ -1485,7 +1615,8 @@ export default [
  "images": [
   "src/photos/stories/12-05-2026-steve-kuo-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7535028217204846592/"},
 {
  "date": "12/6/2026",
  "name": "elie krugolets",
@@ -1493,7 +1624,8 @@ export default [
  "images": [
   "src/photos/stories/12-06-2026-elie-krugolets-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7535390605124947968/"},
 {
  "date": "12/7/2026",
  "name": "timothy ou",
@@ -1501,7 +1633,8 @@ export default [
  "images": [
   "src/photos/stories/12-07-2026-timothy-ou-0.jpg"
  ]
-},
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7535752992927567872/"},
 {
  "date": "12/8/2026",
  "name": "aslan wang",
@@ -1509,5 +1642,6 @@ export default [
  "images": [
   "src/photos/stories/12-08-2026-aslan-wang-0.jpg"
  ]
-}
+,
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7536115380797493248/"}
 ];

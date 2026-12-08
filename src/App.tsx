@@ -11,7 +11,7 @@ import headshot from './photos/headshot.webp';
 import lotusArt from './photos/lotus.png';
 import snowPhoto from './photos/snow.jpg';
 
-type Story = { date: string; name: string; body: string; images: string[] };
+type Story = { date: string; name: string; body: string; images: string[]; link?: string };
 const all: Story[] = stories as Story[];
 const newest = [...all].reverse();
 const MONTHS = ['january','february','march','april','may','june','july','august','september','october','november','december'];
@@ -46,6 +46,7 @@ function StoryModal({ story, onClose }: { story: Story; onClose: () => void }) {
             <h3>{titleCase(story.name)}</h3>
             {story.images.map((p, i) => <img key={i} className="ew-simg" src={storyImages[p]} alt={`${titleCase(story.name)}, from the original post`} loading="lazy" />)}
             {story.body.split(/\n{2,}/).map((p, i) => <p key={i}>{p}</p>)}
+            {story.link && <p><a className="ew-link" href={story.link} target="_blank" rel="noreferrer">read the original post on LinkedIn &rarr;</a></p>}
         </article>
     </div>;
 }
