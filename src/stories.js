@@ -1643,5 +1643,14 @@ export default [
   "src/photos/stories/12-08-2026-aslan-wang-0.jpg"
  ]
 ,
-  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7536115380797493248/"}
+  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7536115380797493248/"},
+{
+ "date": "12/9/2026",
+ "name": "benjamin ang",
+ "body": "How do you decide who to back when anyone can make the numbers on a pitch deck look good?\n\nBenjamin has a simple answer: look at the team.\n\nBenjamin is a Ngee Ann Polytechnic business studies student specialising in entrepreneurship from Singapore.\n\nHe's also an Investment Analyst at Protégé Ventures, Southeast Asia's first student-run VC fund.\n\nProtégé Ventures backs promising student and recent-graduate founders, while training the next generation of VC and tech talent.\n\nThey exist to be the first believers a future unicorn founder ever meets, years before Demo Day, before anyone's pricing the idea.\n\nWhen a startup comes across his desk, Benjamin looks at the founding team first.\n\nWhat have they built before?\n\nWhat's their past work experience?\n\nDo they have both go-to-market and technical skills?\n\nBenjamin has already interned at two startups and two VC firms, including Antler.\n\nNow he's doing something I find super cool: planning to buy a one-way ticket to San Francisco to spend 2 weeks meeting founders and VCs in person, through the Silicon Valley Fellowship!\n\nVery grateful to Benjamin for sharing his story with me, and for every person who has shown me the same thing: you just have to ask!",
+ "images": [
+  "src/photos/stories/12-09-2026-benjamin-ang-0.jpg"
+ ],
+ "link": "https://www.linkedin.com/feed/update/urn:li:activity:7536477768662970368/"
+}
 ];
