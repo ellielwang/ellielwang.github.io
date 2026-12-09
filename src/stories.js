@@ -7,7 +7,8 @@ export default [
   "images": [
    "src/photos/stories/7-4-2026-elizabeth-wang-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:share:7479239918515372032"},
  {
   "date": "7/5/2026",
   "name": "ammar razzak",
@@ -18,7 +19,8 @@ export default [
    "src/photos/stories/7-5-2026-ammar-razzak-1.jpg",
    "src/photos/stories/7-5-2026-ammar-razzak-2.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7479504902898135040"},
  {
   "date": "7/6/2026",
   "name": "omeir honda",
@@ -30,7 +32,8 @@ export default [
    "src/photos/stories/7-6-2026-omeir-honda-0.jpg",
    "src/photos/stories/7-6-2026-omeir-honda-3.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7479859056967589889"},
  {
   "date": "7/7/2026",
   "name": "Ngozi F. Anachebe, PharmD, MD, FACOG",
@@ -41,7 +44,8 @@ export default [
    "src/photos/stories/7-7-2026-ngozi-f-anachebe-pharmd-md-facog-2.jpg",
    "src/photos/stories/7-7-2026-ngozi-f-anachebe-pharmd-md-facog-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7480325971670233088"},
  {
   "date": "7/8/2026",
   "name": "girish menon",
@@ -51,7 +55,8 @@ export default [
    "src/photos/stories/7-8-2026-girish-menon-1.jpg",
    "src/photos/stories/7-8-2026-girish-menon-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7480601505847287808"},
  {
   "date": "7/9/2026",
   "name": "will huber",
@@ -62,7 +67,8 @@ export default [
    "src/photos/stories/7-9-2026-will-huber-2.jpg",
    "src/photos/stories/7-9-2026-will-huber-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7481025227322482688"},
  {
   "date": "7/10/2026",
   "name": "ellie fleming",
@@ -72,7 +78,8 @@ export default [
    "src/photos/stories/7-10-2026-ellie-fleming-1.jpg",
    "src/photos/stories/7-10-2026-ellie-fleming-0.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7481335013079252992"},
  {
   "date": "7/11/2026",
   "name": "robert anthony",
@@ -82,7 +89,8 @@ export default [
    "src/photos/stories/7-11-2026-robert-anthony-0.png",
    "src/photos/stories/7-11-2026-robert-anthony-1.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7481689737951584256"},
  {
   "date": "7/12/2026",
   "name": "kush santosh",
@@ -92,7 +100,8 @@ export default [
    "src/photos/stories/7-12-2026-kush-santosh-0.jpg",
    "src/photos/stories/7-12-2026-kush-santosh-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7482074573866307584"},
  {
   "date": "7/13/2026",
   "name": "alex zou",
@@ -102,7 +111,8 @@ export default [
    "src/photos/stories/7-13-2026-alex-zou-0.jpg",
    "src/photos/stories/7-13-2026-alex-zou-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7482805262404390912"},
  {
   "date": "7/13/2026",
   "name": "angie lin",
@@ -111,7 +121,8 @@ export default [
    "src/photos/stories/7-13-2026-angie-lin-0.jpg",
    "src/photos/stories/7-13-2026-angie-lin-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7482439071118692352"},
  {
   "date": "7/14/2026",
   "name": "catherine ling",
@@ -121,7 +132,8 @@ export default [
    "src/photos/stories/7-14-2026-catherine-ling-1.jpg",
    "src/photos/stories/7-14-2026-catherine-ling-0.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7483158878591885313"},
  {
   "date": "7/15/2026",
   "name": "michael mcginn",
@@ -131,7 +143,8 @@ export default [
    "src/photos/stories/7-15-2026-michael-mcginn-1.jpg",
    "src/photos/stories/7-15-2026-michael-mcginn-0.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7483513680102526976"},
  {
   "date": "7/16/2026",
   "name": "pranav rohit",
@@ -142,7 +155,8 @@ export default [
    "src/photos/stories/7-16-2026-pranav-rohit-2.jpg",
    "src/photos/stories/7-16-2026-pranav-rohit-1.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7483904975178338304"},
  {
   "date": "7/17/2026",
   "name": "thya gutta",
@@ -153,7 +167,8 @@ export default [
    "src/photos/stories/7-17-2026-thya-gutta-2.png",
    "src/photos/stories/7-17-2026-thya-gutta-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7484234386561974274"},
  {
   "date": "7/18/2026",
   "name": "andrew mathis",
@@ -163,7 +178,8 @@ export default [
    "src/photos/stories/7-18-2026-andrew-mathis-0.png",
    "src/photos/stories/7-18-2026-andrew-mathis-1.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7484619988092424192"},
  {
   "date": "7/19/2026",
   "name": "katherine perry",
@@ -175,7 +191,8 @@ export default [
    "src/photos/stories/7-19-2026-katherine-perry-0.jpg",
    "src/photos/stories/7-19-2026-katherine-perry-2.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485017687316787200"},
  {
   "date": "7/20/2026",
   "name": "vincent nguyen",
@@ -187,7 +204,8 @@ export default [
    "src/photos/stories/7-20-2026-vincent-nguyen-0.jpg",
    "src/photos/stories/7-20-2026-vincent-nguyen-2.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485274112286720000"},
  {
   "date": "7/21/2026",
   "name": "marqee ivory",
@@ -198,7 +216,8 @@ export default [
    "src/photos/stories/7-21-2026-marqee-ivory-2.jpg",
    "src/photos/stories/7-21-2026-marqee-ivory-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7485710194430115840"},
  {
   "date": "7/22/2026",
   "name": "ashlee azizz",
@@ -208,7 +227,8 @@ export default [
    "src/photos/stories/7-22-2026-ashlee-azizz-0.jpg",
    "src/photos/stories/7-22-2026-ashlee-azizz-1.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7486066848338259968"},
  {
   "date": "7/23/2026",
   "name": "kennith lee",
@@ -219,7 +239,8 @@ export default [
    "src/photos/stories/7-23-2026-kennith-lee-1.png",
    "src/photos/stories/7-23-2026-kennith-lee-0.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7486402509662519296"},
  {
   "date": "7/24/2026",
   "name": "bria smith",
@@ -229,7 +250,8 @@ export default [
    "src/photos/stories/7-24-2026-bria-smith-1.jpg",
    "src/photos/stories/7-24-2026-bria-smith-0.png"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7486817011189202944"},
  {
   "date": "7/25/2026",
   "name": "ben aratame",
@@ -240,7 +262,8 @@ export default [
    "src/photos/stories/7-25-2026-ben-aratame-0.jpg",
    "src/photos/stories/7-25-2026-ben-aratame-2.jpg"
   ]
- },
+ ,
+  "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7487086188298858496"},
  {
   "date": "7/26/2026",
   "name": "karishma pandit",
