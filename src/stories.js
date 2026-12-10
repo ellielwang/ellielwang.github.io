@@ -1675,5 +1675,14 @@ export default [
   "src/photos/stories/12-09-2026-benjamin-ang-0.jpg"
  ],
  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7536477768662970368/"
+},
+{
+ "date": "12/10/2026",
+ "name": "nicolas dunlap",
+ "body": "How does a CS student end up on the go-to-market team at a farm research lab?\n\nNicolas Dunlap (Nico for short!) is a student at Ohio State studying CS!\n\nWhen he got to college, he went on the hunt for CS internships.\n\nLast October, he made a LinkedIn account and figured he'd start there!\n\nThen someone at a social event showed him Cursor: a coding agent and software development environment that writes, edits, and debugs code.\n\nAt first he used it to explain how to write code, instead of just having it write the code!\n\nThat got him building his first app, and he started posting on LinkedIn to market it.\n\nNico saw other people his age giving themselves an edge outside of coding practice problems, so starting at the end of January, he posted every day until the summer.\n\nThat's how he met Vincent Todd! They'd been commenting on each other's posts, and when Nicolas shared his analytics across platforms, Vincent commented that he'd love to work with him.\n\nNow Nico is one of the go-to-market interns at Todd!\n\nHe's also building Trayce with his co-founder: a desktop app that runs on a local model, so your data stays on your computer. You can search your files by describing them, like a picture of food at a restaurant from a few weeks ago!\n\nThese days he's trying to hit 1K followers on X, and he only started a few weeks ago!\n\nExcited to keep interviewing and writing about the people running farms across America alongside him!\n\nVery grateful for Nicolas Dunlap sharing his story with me, and for every person who has shown me the same thing: you just have to ask!",
+ "images": [
+  "src/photos/stories/12-10-2026-nicolas-dunlap-0.jpg"
+ ],
+ "link": "https://www.linkedin.com/feed/update/urn:li:activity:7536840156532658177/"
 }
 ];
