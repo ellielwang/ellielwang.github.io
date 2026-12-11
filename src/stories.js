@@ -1684,5 +1684,14 @@ export default [
   "src/photos/stories/12-10-2026-nicolas-dunlap-0.jpg"
  ],
  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7536840156532658177/"
+},
+{
+ "date": "12/11/2026",
+ "name": "biswarupa barik",
+ "body": "Have you ever been scared to message someone you've never met?\n\nBiswarupa Barik started a reading community in college, where people bring their own books to one spot every weekend and read quietly together for 2 to 3 hours.\n\nTwo years later, 25,000 readers have joined her!\n\nWorking with those readers, Biswarupa started meeting authors, and she noticed a gap.\n\nBig names have publishing houses and PR agencies behind them, while so many new authors have a great book and no way to reach readers.\n\nSo she started helping authors launch their books in India, building an online community first and then hosting events at bookstores and cafes.\n\nTo land those events, Biswarupa DMed bookstore and cafe owners on Instagram, and she shared she was really scared the first time.\n\nThey all agreed, since bookstores were happy to have people walking through their doors again.\n\nShe's now hosted launches for around 50 authors, and she reads every single book before she hosts so she can do it justice.\n\nBiswarupa shared with me that in college, she barely spoke up, and now she can talk in front of 500 people!\n\nHer tip when you're nervous on stage: pick one person or object in the room and keep your eyes on it.\n\nWhat stuck with me most was Biswarupa's reminder that someone will always look ahead of you, and what matters is being better than you were yesterday!\n\nAs someone who sends a lot of cold messages too, I really related to how she just kept asking!\n\nVery grateful for Biswarupa Barik sharing her story with me, and for every person who has shown me the same thing: you just have to ask!",
+ "images": [
+  "src/photos/stories/12-11-2026-biswarupa-barik-0.jpg"
+ ],
+ "link": "https://www.linkedin.com/feed/update/urn:li:activity:7537202544390078465/"
 }
 ];
