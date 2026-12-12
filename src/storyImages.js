@@ -1,3 +1,4 @@
+import i294 from './photos/stories/12-12-2026-sarah-leong-0.jpg';
 import i0 from './photos/stories/10-1-2026-nicholas-low-0.jpg';
 import i1 from './photos/stories/10-10-2026-radin-shahravan-0.png';
 import i2 from './photos/stories/10-11-2026-solo-0.jpg';
@@ -589,4 +590,5 @@ export default {
   "src/photos/stories/12-09-2026-benjamin-ang-0.jpg": i291,
   "src/photos/stories/12-10-2026-nicolas-dunlap-0.jpg": i292,
   "src/photos/stories/12-11-2026-biswarupa-barik-0.jpg": i293,
+  "src/photos/stories/12-12-2026-sarah-leong-0.jpg": i294,
 };
