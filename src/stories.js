@@ -1702,5 +1702,14 @@ export default [
   "src/photos/stories/12-12-2026-sarah-leong-0.jpg"
  ],
  "link": "https://www.linkedin.com/feed/update/urn:li:activity:7537564932255567872/"
+},
+{
+ "date": "12/13/2026",
+ "name": "brian park",
+ "body": "What makes someone return to the very thing they once wanted to escape?\n\nFor Brian Park, it was the family farm.\n\nGrowing up, Brian watched his father, a first-generation farmer, come home late, exhausted, and covered in dirt. After experiencing some of the hardest jobs himself, farming was the last thing he imagined doing.\n\nBut after exploring different careers, Brian and his wife found themselves at a turning point in Georgia. His father's organic farm was growing and needed help, while they were ready for a change.\n\nSo in 2006, Brian returned to the family farm, hoping for a fresh start. Ironically, his first year became the worst farming season his father had ever experienced.\n\nHeavy spring rains made it one of their wettest years, teaching Brian a lesson he'd carry with him: farming demands patience, and no amount of hard work can guarantee immediate results.\n\nNearly two decades later, that patience would be tested again.\n\nIn 2024, market conditions left the farm without enough tomato acreage to remain profitable, leading to significant financial losses.\n\nTomatoes were Brian's favorite crop, but also one of the riskiest. They kept the business running, yet their future depended heavily on unpredictable markets.\n\nAfter putting so much into the farm, Brian began questioning how many more difficult years they could survive.\n\nBut just as he'd learned in 2006, one season doesn't tell the whole story. In 2025, they regained much of their tomato acreage and finally had a better year!\n\nBeyond the crops, Brian has also developed his own approach to leadership.\n\nBrian gives his employees more freedom and responsibility: some have been with the farm for over 20 years, and he credits Rigo, a crew member known for staying calm under pressure, for teaching him to approach challenges with a cooler head.\n\nFor Brian, success has also grown to be about the health of his family, his employees, and everyone who helps keep the farm going.\n\nAnd despite the challenges, he still treasures the little things, like bringing his kids and two Labradors to work or spending a day making homemade sauces and salsa from their tomatoes.\n\nWhen I asked what he hoped the next generation would inherit, Brian emphasized the importance of valuing food for its quality, because whether farms like his will still be around for his children depends partly on the choices consumers make today.\n\nVery grateful to Brian Park for sharing his story with me, and for every person who has shown me the same thing: you just have to ask!",
+ "images": [
+  "src/photos/stories/12-13-2026-brian-park-0.jpg"
+ ],
+ "link": "https://www.linkedin.com/feed/update/urn:li:activity:7537927320108548096/"
 }
 ];
