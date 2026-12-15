@@ -1,3 +1,5 @@
+import i297 from './photos/stories/12-15-2026-hannah-pike-0.jpg';
+import i296 from './photos/stories/12-14-2026-barclay-daranyi-0.jpg';
 import i295 from './photos/stories/12-13-2026-brian-park-0.jpg';
 import i294 from './photos/stories/12-12-2026-sarah-leong-0.jpg';
 import i0 from './photos/stories/10-1-2026-nicholas-low-0.jpg';
@@ -593,4 +595,6 @@ export default {
   "src/photos/stories/12-11-2026-biswarupa-barik-0.jpg": i293,
   "src/photos/stories/12-12-2026-sarah-leong-0.jpg": i294,
   "src/photos/stories/12-13-2026-brian-park-0.jpg": i295,
+  "src/photos/stories/12-14-2026-barclay-daranyi-0.jpg": i296,
+  "src/photos/stories/12-15-2026-hannah-pike-0.jpg": i297,
 };
