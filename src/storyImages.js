@@ -1,3 +1,4 @@
+import i298 from './photos/stories/12-16-2026-abdullah-hasanjee-0.jpg';
 import i297 from './photos/stories/12-15-2026-hannah-pike-0.jpg';
 import i296 from './photos/stories/12-14-2026-barclay-daranyi-0.jpg';
 import i295 from './photos/stories/12-13-2026-brian-park-0.jpg';
@@ -597,4 +598,5 @@ export default {
   "src/photos/stories/12-13-2026-brian-park-0.jpg": i295,
   "src/photos/stories/12-14-2026-barclay-daranyi-0.jpg": i296,
   "src/photos/stories/12-15-2026-hannah-pike-0.jpg": i297,
+  "src/photos/stories/12-16-2026-abdullah-hasanjee-0.jpg": i298,
 };
