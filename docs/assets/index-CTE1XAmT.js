@@ -4122,7 +4122,7 @@ Hannah told me farming is a way to get to know yourself better, and proof you ca
 
 After 5 years at Lewis Farm, Hannah is wrapping up the year there, taking some holiday rest, then farming somewhere new.
 
-Very grateful for Hannah Pike sharing her story with me, and for every person who has shown me the same thing: you just have to ask!`,images:["src/photos/stories/12-15-2026-hannah-pike-0.jpg"],link:"https://www.linkedin.com/feed/update/urn:li:activity:7538652095860813824/"},{date:"12/16/2026",name:"abdullah hasanjee",body:`Continuing to tell these stories, one at a time. This one starts with a conversation about physician billing!
+Very grateful for Hannah Pike sharing her story with me, and for every person who has shown me the same thing: you just have to ask!`,images:["src/photos/stories/12-15-2026-hannah-pike-0.jpg"],link:"https://www.linkedin.com/feed/update/urn:li:activity:7538652095860813824/"},{date:"12/16/2026",name:"abdullah hasanjee",body:`What do physician billing, Minecraft, and construction have in common?
 
 Abdullah Hasanjee explained to me that most complex processes, like the ones he learned in medical billing, follow a logical process underneath all the rules that he can break down into steps and build with code.
 
